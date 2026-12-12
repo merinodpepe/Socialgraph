@@ -1,0 +1,4969 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "label": "Pepe",
+      "group": "Yo, Salle, Uni, Familia, Amigos, Mugenders, Cachorritas, cole, materna, paterna",
+      "x": 0,
+      "y": 0,
+      "attributes": {
+        "color": "#e74c3c",
+        "size": 18
+      }
+    },
+    {
+      "id": "3",
+      "label": "Daniela",
+      "group": "Familia, amigos daniela, materna, Aymerich, Elenas",
+      "x": 256.9580667634763,
+      "y": -288.1564517736715,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "4",
+      "label": "Clara Font",
+      "group": "Uni",
+      "x": 135.75206190017863,
+      "y": 234.71621346761043,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "5",
+      "label": "Òscar",
+      "group": "Uni",
+      "x": 2.9278858108141446,
+      "y": 298.8405514276419,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "6",
+      "label": "Resi",
+      "group": "Uni",
+      "x": -83.99752984850684,
+      "y": 329.8570224980561,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "7",
+      "label": "Grau",
+      "group": "Salle, cole",
+      "x": -86.04199952064285,
+      "y": -69.22308562502927,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "8",
+      "label": "Elías",
+      "group": "Salle, cole",
+      "x": -68.10045223836458,
+      "y": 4.062559611028931,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "9",
+      "label": "Pol",
+      "group": "Salle, cole",
+      "x": -255.88226650401594,
+      "y": -10.581250936306601,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "10",
+      "label": "Susanna",
+      "group": "BestFriends, Stignasi, Cachorritas",
+      "x": -42.771420895288024,
+      "y": -175.4817855270322,
+      "attributes": {
+        "color": "#7986cb",
+        "size": 12
+      }
+    },
+    {
+      "id": "11",
+      "label": "Zua",
+      "group": "BestFriends, Salle, Cachorritas, cole",
+      "x": -117.97929232020874,
+      "y": 49.95808927525801,
+      "attributes": {
+        "color": "#7986cb",
+        "size": 12
+      }
+    },
+    {
+      "id": "12",
+      "label": "Ponsa",
+      "group": "Salle, Cole",
+      "x": -187.4082811099387,
+      "y": 21.682798270392396,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "1781463974764",
+      "label": "Anna",
+      "group": "Uni",
+      "x": -33.93640497022002,
+      "y": 226.74606842129623,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "1781464348317",
+      "label": "Joan",
+      "group": "Salle, cole",
+      "x": -139.60148829919933,
+      "y": -102.65877322384854,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "1781464430038",
+      "label": "Ferran",
+      "group": "Salle, cole",
+      "x": -140.4728720102153,
+      "y": -25.825328304510414,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430039",
+      "label": "August",
+      "group": "Salle, cole",
+      "x": -204.36941414783763,
+      "y": -60.51891658695304,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430040",
+      "label": "Mama",
+      "group": "Familia, materna",
+      "x": 277.0950211451439,
+      "y": -412.3099217812235,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430041",
+      "label": "Papa",
+      "group": "Familia",
+      "x": 732.7186238327647,
+      "y": -312.2218043037193,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430042",
+      "label": "Alicia",
+      "group": "Uni, tresmosqueteras",
+      "x": 97.42413179937874,
+      "y": 403.9006671806952,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430043",
+      "label": "Paula",
+      "group": "Uni, tresmosqueteras",
+      "x": 64.44504506631671,
+      "y": 181.87746299639556,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430044",
+      "label": "Lidia",
+      "group": "Uni, tresmosqueteras",
+      "x": 84.45383953858344,
+      "y": 313.58074198585604,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430045",
+      "label": "Yeray",
+      "group": "Uni, Abrera",
+      "x": 167.5807814701954,
+      "y": 334.4253323959738,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430046",
+      "label": "Ivan",
+      "group": "Uni, Abrera",
+      "x": 4.311810748937557,
+      "y": 399.825300176237,
+      "attributes": {
+        "color": "#3498db",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430047",
+      "label": "Armand",
+      "group": "cole",
+      "x": -257.9186830185193,
+      "y": -115.1031852855258,
+      "attributes": {
+        "color": "#3b1e12",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430048",
+      "label": "Cri",
+      "group": "Familia",
+      "x": 649.3691267565921,
+      "y": 154.66686910881586,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430049",
+      "label": "Carolina Peiro",
+      "group": "Mugenders",
+      "x": -375.31707595098055,
+      "y": 20.559128597542625,
+      "attributes": {
+        "color": "#f750f1",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430050",
+      "label": "Ines Ruiz",
+      "group": "Mugenders",
+      "x": -328.492848294902,
+      "y": 184.7271267222859,
+      "attributes": {
+        "color": "#f750f1",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430051",
+      "label": "Mar del",
+      "group": "Mugenders",
+      "x": -444.1849964107198,
+      "y": 126.74870822015016,
+      "attributes": {
+        "color": "#f750f1",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430052",
+      "label": "Marcel",
+      "group": "BestFriends, cole",
+      "x": -10.592145710174638,
+      "y": -67.67163285142126,
+      "attributes": {
+        "color": "#1c3ee9",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430053",
+      "label": "Cris Acha",
+      "group": "Stignasi, Cachorritas",
+      "x": -127.79567366936239,
+      "y": -195.41730542693782,
+      "attributes": {
+        "color": "#046c1e",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430054",
+      "label": "Anto",
+      "group": "Stignasi, Cachorritas",
+      "x": -88.98884223574669,
+      "y": -276.6396514729152,
+      "attributes": {
+        "color": "#046c1e",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430055",
+      "label": "Carlota",
+      "group": "Stignasi",
+      "x": -237.48989378208253,
+      "y": -256.48864550091247,
+      "attributes": {
+        "color": "#046c1e",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430056",
+      "label": "Berta Garros",
+      "group": "Stignasi",
+      "x": -213.58429021975846,
+      "y": -348.3087687230214,
+      "attributes": {
+        "color": "#046c1e",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430057",
+      "label": "Andrea Sant ingai",
+      "group": "Stignasi",
+      "x": -117.48871950096273,
+      "y": -380.0028310437031,
+      "attributes": {
+        "color": "#046c1e",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430058",
+      "label": "Alejandro sure",
+      "group": "amigos daniela",
+      "x": 75.31296237979338,
+      "y": -249.84523468767853,
+      "attributes": {
+        "color": "#580585",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430059",
+      "label": "Pol galvez",
+      "group": "amigos daniela",
+      "x": 183.85185748370316,
+      "y": -396.72207579740683,
+      "attributes": {
+        "color": "#580585",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430060",
+      "label": "Sofia cohen",
+      "group": "Salle",
+      "x": -152.65475461867865,
+      "y": 116.3766100767426,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430061",
+      "label": "Martina belart",
+      "group": "cole",
+      "x": -243.5975281151695,
+      "y": 80.88783011346528,
+      "attributes": {
+        "color": "#3b1e12",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430062",
+      "label": "Julia marras",
+      "group": "",
+      "x": -194.49857297060592,
+      "y": -155.6647486187694,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430063",
+      "label": "unai chr",
+      "group": "",
+      "x": -446.10095330388356,
+      "y": -311.2327595236111,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430064",
+      "label": "Rocio tia",
+      "group": "Familia, materna",
+      "x": 228.6395193776391,
+      "y": 199.23271835981407,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430065",
+      "label": "nachete",
+      "group": "Familia, materna",
+      "x": 405.0533291891664,
+      "y": -14.762038508530543,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430066",
+      "label": "Marta tia",
+      "group": "Familia, materna",
+      "x": 152.9613006844812,
+      "y": 357.4217906323534,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430067",
+      "label": "Lucia",
+      "group": "Familia, materna",
+      "x": 309.891902851228,
+      "y": -150.1867040526642,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430068",
+      "label": "Dora",
+      "group": "Familia, materna",
+      "x": 491.318301577151,
+      "y": 42.76511593406219,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430069",
+      "label": "Vega",
+      "group": "Familia, materna",
+      "x": 422.6550288064238,
+      "y": -188.61019166955205,
+      "attributes": {
+        "color": "#A78BFA",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_dani",
+      "label": "Dani tio",
+      "group": "Familia, paterna",
+      "x": 312.23962387117825,
+      "y": -300.5224803044398,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_elisa",
+      "label": "Elisa tia",
+      "group": "Familia, paterna",
+      "x": 409.2143605028349,
+      "y": -237.90833838211043,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_etiene",
+      "label": "Etiene",
+      "group": "Familia, paterna",
+      "x": -43.72358426358507,
+      "y": -455.0698033310727,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_alicia",
+      "label": "Alicia tia",
+      "group": "Familia, paterna",
+      "x": 248.49995273853622,
+      "y": -558.260648964259,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_andrea",
+      "label": "Andrea",
+      "group": "Familia, paterna",
+      "x": 100.57723430041295,
+      "y": -261.0347101453261,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_carlos",
+      "label": "Carlos",
+      "group": "Familia, paterna",
+      "x": 299.0474819523871,
+      "y": -447.9669545254856,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_clara",
+      "label": "Clara",
+      "group": "Familia, paterna",
+      "x": 277.81251614206144,
+      "y": -742.4099761461091,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_nico",
+      "label": "Nico",
+      "group": "Familia, paterna",
+      "x": 90.58197363957818,
+      "y": -641.968462562055,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_max",
+      "label": "Max",
+      "group": "Familia, paterna",
+      "x": 499.2013453782311,
+      "y": -719.0896138930929,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_gabriela",
+      "label": "Gabriela",
+      "group": "Familia, paterna",
+      "x": 636.3181871432637,
+      "y": -474.7689251865555,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_pablo",
+      "label": "Pablo",
+      "group": "Familia, paterna",
+      "x": 454.9484248507857,
+      "y": -451.9147777581921,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "pat_matilda",
+      "label": "Matilda",
+      "group": "Familia, paterna",
+      "x": 606.7451431193429,
+      "y": -217.68374603004085,
+      "attributes": {
+        "color": "#F97316",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10000",
+      "label": "José María Delgado",
+      "group": "Familia, materna",
+      "x": -125.22701568911808,
+      "y": 348.7085863592333,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10001",
+      "label": "Mercedes Sánchez",
+      "group": "Familia, materna",
+      "x": 81.30366430849872,
+      "y": 162.9310316942862,
+      "attributes": {
+        "color": "#2ecc71",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10002",
+      "label": "Elena",
+      "group": "Familia, materna, Elenas",
+      "x": -86.53395301295377,
+      "y": -40.020144679046524,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10004",
+      "label": "Isa",
+      "group": "Familia, materna, Elenas",
+      "x": -279.6704442810289,
+      "y": 132.06429309641587,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10005",
+      "label": "Jordi",
+      "group": "Familia, materna, Familia politica, Elenas",
+      "x": 61.6447457747876,
+      "y": 70.62754999891072,
+      "attributes": {
+        "color": "#95a5a6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10006",
+      "label": "Edu",
+      "group": "Familia, materna, Elenas",
+      "x": -198.58581441260046,
+      "y": 383.9176200625837,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10007",
+      "label": "Laura",
+      "group": "Familia, materna, Familia politica, Elenas",
+      "x": 249.81130667777606,
+      "y": 487.286232991441,
+      "attributes": {
+        "color": "#95a5a6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10008",
+      "label": "Javi (hijo Elena)",
+      "group": "Familia, materna, Elenas",
+      "x": -373.3766119293995,
+      "y": 154.56193625020984,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10009",
+      "label": "Astrid",
+      "group": "Familia, materna, Elenas",
+      "x": 179.121836209257,
+      "y": 115.98382135056413,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10010",
+      "label": "Valeria",
+      "group": "Familia, materna, Elenas",
+      "x": -367.23658825286014,
+      "y": -143.32987047968987,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10011",
+      "label": "Candela",
+      "group": "Familia, materna, Elenas",
+      "x": -56.056133223831175,
+      "y": 563.700698756445,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10012",
+      "label": "Claudia",
+      "group": "Familia, materna, Elenas",
+      "x": -590.9949118750618,
+      "y": -57.4957258147292,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10013",
+      "label": "Nico (hijo Javi)",
+      "group": "Familia, materna, Elenas",
+      "x": 140.85675745809488,
+      "y": -2.2882969056136373,
+      "attributes": {
+        "color": "#e67e22",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10014",
+      "label": "Charo Delgado",
+      "group": "Familia, materna, Aymerich",
+      "x": -151.11795754991672,
+      "y": -394.0199229832186,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10015",
+      "label": "Joan Aymerich",
+      "group": "Familia, materna, Familia politica, Aymerich",
+      "x": 62.72006596764485,
+      "y": -524.5543400421885,
+      "attributes": {
+        "color": "#95a5a6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10016",
+      "label": "Joan (hijo)",
+      "group": "Familia, materna, Aymerich",
+      "x": -82.45008569213273,
+      "y": 142.4875196769206,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10017",
+      "label": "Joan Jr.",
+      "group": "Familia, materna, Aymerich",
+      "x": 317.5086567729309,
+      "y": 392.7811453788775,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10018",
+      "label": "Ali",
+      "group": "Familia, materna, Aymerich",
+      "x": -83.94745593988186,
+      "y": -88.19290915961719,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10019",
+      "label": "Santi",
+      "group": "Familia, materna, Aymerich",
+      "x": 275.69087343048,
+      "y": -273.63481387869047,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10020",
+      "label": "Judith",
+      "group": "Familia, materna, Aymerich",
+      "x": 231.09691370543618,
+      "y": 419.4185726396263,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10021",
+      "label": "Cuca",
+      "group": "Familia, materna, Aymerich",
+      "x": 18.868642414785874,
+      "y": -110.55028376555637,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10022",
+      "label": "Hijo α",
+      "group": "Familia, materna, Aymerich",
+      "x": 396.5980026561385,
+      "y": 431.2244096710891,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10023",
+      "label": "Hijo β",
+      "group": "Familia, materna, Aymerich",
+      "x": 519.9591809456635,
+      "y": -543.342273799691,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10024",
+      "label": "Javi Aymerich",
+      "group": "Familia, materna, Aymerich",
+      "x": -96.74253266829544,
+      "y": 25.7767033123197,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10025",
+      "label": "Aymeric",
+      "group": "Familia, materna, Aymerich",
+      "x": 16.9508110192692,
+      "y": -369.8288149396897,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10026",
+      "label": "Hijo γ",
+      "group": "Familia, materna, Aymerich",
+      "x": 573.0266039284736,
+      "y": 339.3143806400803,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10027",
+      "label": "Hija α",
+      "group": "Familia, materna, Aymerich",
+      "x": 19.619378890227342,
+      "y": 216.33896440625855,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10028",
+      "label": "Inés Elías",
+      "group": "Salle",
+      "x": 192.42778927277735,
+      "y": 77.45883731700665,
+      "attributes": {
+        "color": "#A8CFA8",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10029",
+      "label": "Sanro",
+      "group": "",
+      "x": 430.1749720419547,
+      "y": 202.15249455222326,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10030",
+      "label": "Carlos Mora",
+      "group": "Cachorritas",
+      "x": 294.99648534606865,
+      "y": -154.50759044098447,
+      "attributes": {
+        "color": "#7986cb",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10031",
+      "label": "Javiera Undurraga",
+      "group": "Cachorritas",
+      "x": 184.65953767098415,
+      "y": -221.10600701683381,
+      "attributes": {
+        "color": "#7986cb",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10032",
+      "label": "Elena Mora",
+      "group": "Cachorritas",
+      "x": 204.11331226348227,
+      "y": -116.76414150684026,
+      "attributes": {
+        "color": "#7986cb",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10033",
+      "label": "Carla Terrasa",
+      "group": "amigos",
+      "x": 308.28054529444785,
+      "y": 18.200186038228544,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10034",
+      "label": "Arnau",
+      "group": "amigos",
+      "x": -37.830679102982764,
+      "y": 82.84550148317375,
+      "attributes": {
+        "color": "#9b59b6",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10035",
+      "label": "Nora",
+      "group": "",
+      "x": 7.645602991616072,
+      "y": -368.8209750015612,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10036",
+      "label": "Sonia",
+      "group": "",
+      "x": 48.331486317097735,
+      "y": -127.86738648615614,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10037",
+      "label": "Iván",
+      "group": "",
+      "x": 64.8133046107586,
+      "y": -595.5457960847056,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n10038",
+      "label": "Pol Ochoa",
+      "group": "",
+      "x": 472.9359885083543,
+      "y": 2.44348724664188,
+      "attributes": {
+        "color": "#8892a4",
+        "size": 12
+      }
+    },
+    {
+      "id": "n1781464430070",
+      "label": "David dani",
+      "group": "cole",
+      "x": 383.60552301348815,
+      "y": -292.0866567522104,
+      "attributes": {
+        "color": "#3b1e12",
+        "size": 12
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1_3",
+      "source": "1",
+      "target": "3",
+      "label": "hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_1_4",
+      "source": "1",
+      "target": "4",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1_5",
+      "source": "1",
+      "target": "5",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1_6",
+      "source": "1",
+      "target": "6",
+      "label": "Amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_4_5",
+      "source": "4",
+      "target": "5",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_5_6",
+      "source": "5",
+      "target": "6",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_1_7",
+      "source": "1",
+      "target": "7",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_1_8",
+      "source": "1",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1_9",
+      "source": "1",
+      "target": "9",
+      "label": "amigo",
+      "weight": 3.5
+    },
+    {
+      "id": "e_1_10",
+      "source": "1",
+      "target": "10",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_11",
+      "source": "1",
+      "target": "11",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_12",
+      "source": "1",
+      "target": "12",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_7_8",
+      "source": "7",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_9_12",
+      "source": "9",
+      "target": "12",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_9_8",
+      "source": "9",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_12_8",
+      "source": "12",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4.1
+    },
+    {
+      "id": "e_7_12",
+      "source": "7",
+      "target": "12",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_7_9",
+      "source": "7",
+      "target": "9",
+      "label": "Amigos",
+      "weight": 4.1
+    },
+    {
+      "id": "e_11_10",
+      "source": "11",
+      "target": "10",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_1781463974764",
+      "source": "1",
+      "target": "1781463974764",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_5_1781463974764",
+      "source": "5",
+      "target": "1781463974764",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_6_1781463974764",
+      "source": "6",
+      "target": "1781463974764",
+      "label": "Amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_4_1781463974764",
+      "source": "4",
+      "target": "1781463974764",
+      "label": "Amigos cercanos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1781464348317_8",
+      "source": "1781464348317",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464348317_7",
+      "source": "1781464348317",
+      "target": "7",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464348317_9",
+      "source": "1781464348317",
+      "target": "9",
+      "label": "Amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_1781464348317_12",
+      "source": "1781464348317",
+      "target": "12",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464348317_1",
+      "source": "1781464348317",
+      "target": "1",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_1781464348317",
+      "source": "1781464430038",
+      "target": "1781464348317",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_8",
+      "source": "1781464430038",
+      "target": "8",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_1",
+      "source": "1781464430038",
+      "target": "1",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_9",
+      "source": "1781464430038",
+      "target": "9",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_7",
+      "source": "1781464430038",
+      "target": "7",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_1781464430038_12",
+      "source": "1781464430038",
+      "target": "12",
+      "label": "Amigos cercanos",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430039_7",
+      "source": "n1781464430039",
+      "target": "7",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430039_8",
+      "source": "n1781464430039",
+      "target": "8",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430039_9",
+      "source": "n1781464430039",
+      "target": "9",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430039_12",
+      "source": "n1781464430039",
+      "target": "12",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430039_1781464348317",
+      "source": "n1781464430039",
+      "target": "1781464348317",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430039_1781464430038",
+      "source": "n1781464430039",
+      "target": "1781464430038",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_1_n1781464430039",
+      "source": "1",
+      "target": "n1781464430039",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430040_1",
+      "source": "n1781464430040",
+      "target": "1",
+      "label": "Familia",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430040_3",
+      "source": "n1781464430040",
+      "target": "3",
+      "label": "Familia",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_1",
+      "source": "n1781464430041",
+      "target": "1",
+      "label": "Familia",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_3",
+      "source": "n1781464430041",
+      "target": "3",
+      "label": "Familia",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_n1781464430040",
+      "source": "n1781464430041",
+      "target": "n1781464430040",
+      "label": "Familia",
+      "weight": -4.1
+    },
+    {
+      "id": "e_n1781464430042_1",
+      "source": "n1781464430042",
+      "target": "1",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430042_4",
+      "source": "n1781464430042",
+      "target": "4",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430042_5",
+      "source": "n1781464430042",
+      "target": "5",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430042_6",
+      "source": "n1781464430042",
+      "target": "6",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430042_1781463974764",
+      "source": "n1781464430042",
+      "target": "1781463974764",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_1",
+      "source": "n1781464430043",
+      "target": "1",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_4",
+      "source": "n1781464430043",
+      "target": "4",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_5",
+      "source": "n1781464430043",
+      "target": "5",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_6",
+      "source": "n1781464430043",
+      "target": "6",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_1781463974764",
+      "source": "n1781464430043",
+      "target": "1781463974764",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430043_n1781464430042",
+      "source": "n1781464430043",
+      "target": "n1781464430042",
+      "label": "Uni",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430045_1",
+      "source": "n1781464430045",
+      "target": "1",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430045_4",
+      "source": "n1781464430045",
+      "target": "4",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430045_5",
+      "source": "n1781464430045",
+      "target": "5",
+      "label": "Uni",
+      "weight": 3.6
+    },
+    {
+      "id": "e_n1781464430045_6",
+      "source": "n1781464430045",
+      "target": "6",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430045_1781463974764",
+      "source": "n1781464430045",
+      "target": "1781463974764",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430045_n1781464430042",
+      "source": "n1781464430045",
+      "target": "n1781464430042",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430045_n1781464430043",
+      "source": "n1781464430045",
+      "target": "n1781464430043",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_1",
+      "source": "n1781464430046",
+      "target": "1",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_4",
+      "source": "n1781464430046",
+      "target": "4",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_5",
+      "source": "n1781464430046",
+      "target": "5",
+      "label": "Uni",
+      "weight": 3.6
+    },
+    {
+      "id": "e_n1781464430046_6",
+      "source": "n1781464430046",
+      "target": "6",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_1781463974764",
+      "source": "n1781464430046",
+      "target": "1781463974764",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_n1781464430042",
+      "source": "n1781464430046",
+      "target": "n1781464430042",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_n1781464430043",
+      "source": "n1781464430046",
+      "target": "n1781464430043",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430046_n1781464430045",
+      "source": "n1781464430046",
+      "target": "n1781464430045",
+      "label": "Uni",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430044_1",
+      "source": "n1781464430044",
+      "target": "1",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_4",
+      "source": "n1781464430044",
+      "target": "4",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_5",
+      "source": "n1781464430044",
+      "target": "5",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_6",
+      "source": "n1781464430044",
+      "target": "6",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_1781463974764",
+      "source": "n1781464430044",
+      "target": "1781463974764",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_n1781464430042",
+      "source": "n1781464430044",
+      "target": "n1781464430042",
+      "label": "Uni",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430044_n1781464430043",
+      "source": "n1781464430044",
+      "target": "n1781464430043",
+      "label": "Uni",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430044_n1781464430045",
+      "source": "n1781464430044",
+      "target": "n1781464430045",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430044_n1781464430046",
+      "source": "n1781464430044",
+      "target": "n1781464430046",
+      "label": "Uni",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430047_1",
+      "source": "n1781464430047",
+      "target": "1",
+      "label": "Amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_10_n1781464430047",
+      "source": "10",
+      "target": "n1781464430047",
+      "label": "Pareja",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430048_1",
+      "source": "n1781464430048",
+      "target": "1",
+      "label": "Familia",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430048_3",
+      "source": "n1781464430048",
+      "target": "3",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430048_n1781464430040",
+      "source": "n1781464430048",
+      "target": "n1781464430040",
+      "label": "Familia",
+      "weight": -3
+    },
+    {
+      "id": "e_n1781464430048_n1781464430041",
+      "source": "n1781464430048",
+      "target": "n1781464430041",
+      "label": "Familia",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430050_n1781464430049",
+      "source": "n1781464430050",
+      "target": "n1781464430049",
+      "label": "Mugenders",
+      "weight": 4.1
+    },
+    {
+      "id": "e_1_n1781464430049",
+      "source": "1",
+      "target": "n1781464430049",
+      "label": "Mugenders",
+      "weight": 4
+    },
+    {
+      "id": "e_1_n1781464430050",
+      "source": "1",
+      "target": "n1781464430050",
+      "label": "Mugenders",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430051_1",
+      "source": "n1781464430051",
+      "target": "1",
+      "label": "Mugenders",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430051_n1781464430049",
+      "source": "n1781464430051",
+      "target": "n1781464430049",
+      "label": "Mugenders",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430051_n1781464430050",
+      "source": "n1781464430051",
+      "target": "n1781464430050",
+      "label": "Mugenders",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430049_9",
+      "source": "n1781464430049",
+      "target": "9",
+      "label": "",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n1781464430051_9",
+      "source": "n1781464430051",
+      "target": "9",
+      "label": "",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430050_9",
+      "source": "n1781464430050",
+      "target": "9",
+      "label": "",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n1781464430049_11",
+      "source": "n1781464430049",
+      "target": "11",
+      "label": "",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430050_11",
+      "source": "n1781464430050",
+      "target": "11",
+      "label": "",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430049_n1781464430047",
+      "source": "n1781464430049",
+      "target": "n1781464430047",
+      "label": "Conocidos del cole",
+      "weight": 1.1
+    },
+    {
+      "id": "e_n1781464430039_n1781464430049",
+      "source": "n1781464430039",
+      "target": "n1781464430049",
+      "label": "Tensio unilateral",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430052_10",
+      "source": "n1781464430052",
+      "target": "10",
+      "label": "Conocidos",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430052_11",
+      "source": "n1781464430052",
+      "target": "11",
+      "label": "Conocidos",
+      "weight": 1.6
+    },
+    {
+      "id": "e_1_n1781464430052",
+      "source": "1",
+      "target": "n1781464430052",
+      "label": "Amigos ceranos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_11_7",
+      "source": "11",
+      "target": "7",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_11_8",
+      "source": "11",
+      "target": "8",
+      "label": "Salle",
+      "weight": 3.5
+    },
+    {
+      "id": "e_11_9",
+      "source": "11",
+      "target": "9",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_11_12",
+      "source": "11",
+      "target": "12",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_11_1781464348317",
+      "source": "11",
+      "target": "1781464348317",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_11_1781464430038",
+      "source": "11",
+      "target": "1781464430038",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_11_n1781464430039",
+      "source": "11",
+      "target": "n1781464430039",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430054_n1781464430053",
+      "source": "n1781464430054",
+      "target": "n1781464430053",
+      "label": "Stignasi",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430055_n1781464430053",
+      "source": "n1781464430055",
+      "target": "n1781464430053",
+      "label": "Stignasi",
+      "weight": -2
+    },
+    {
+      "id": "e_n1781464430055_n1781464430054",
+      "source": "n1781464430055",
+      "target": "n1781464430054",
+      "label": "Stignasi",
+      "weight": -3
+    },
+    {
+      "id": "e_n1781464430056_n1781464430053",
+      "source": "n1781464430056",
+      "target": "n1781464430053",
+      "label": "Besties",
+      "weight": 4.1
+    },
+    {
+      "id": "e_n1781464430056_n1781464430054",
+      "source": "n1781464430056",
+      "target": "n1781464430054",
+      "label": "Stignasi",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430056_n1781464430055",
+      "source": "n1781464430056",
+      "target": "n1781464430055",
+      "label": "Stignasi",
+      "weight": -1
+    },
+    {
+      "id": "e_10_n1781464430053",
+      "source": "10",
+      "target": "n1781464430053",
+      "label": "Besties",
+      "weight": 4.6
+    },
+    {
+      "id": "e_10_n1781464430054",
+      "source": "10",
+      "target": "n1781464430054",
+      "label": "Stignasi",
+      "weight": 3.9
+    },
+    {
+      "id": "e_10_n1781464430055",
+      "source": "10",
+      "target": "n1781464430055",
+      "label": "Stignasi",
+      "weight": -4
+    },
+    {
+      "id": "e_10_n1781464430056",
+      "source": "10",
+      "target": "n1781464430056",
+      "label": "Besties",
+      "weight": 4.1
+    },
+    {
+      "id": "e_11_n1781464430053",
+      "source": "11",
+      "target": "n1781464430053",
+      "label": "Cachorritas",
+      "weight": 3.5
+    },
+    {
+      "id": "e_11_n1781464430054",
+      "source": "11",
+      "target": "n1781464430054",
+      "label": "Cachorritas",
+      "weight": 3.9
+    },
+    {
+      "id": "e_11_n1781464430055",
+      "source": "11",
+      "target": "n1781464430055",
+      "label": "Ex-amigos",
+      "weight": -0.8
+    },
+    {
+      "id": "e_1_n1781464430053",
+      "source": "1",
+      "target": "n1781464430053",
+      "label": "Cachorritas",
+      "weight": 3.8
+    },
+    {
+      "id": "e_1_n1781464430054",
+      "source": "1",
+      "target": "n1781464430054",
+      "label": "Cachorritas",
+      "weight": 3.9
+    },
+    {
+      "id": "e_1_n1781464430055",
+      "source": "1",
+      "target": "n1781464430055",
+      "label": "Ex-amigos",
+      "weight": -2.6
+    },
+    {
+      "id": "e_1_n1781464430056",
+      "source": "1",
+      "target": "n1781464430056",
+      "label": "Conocidos cercanos",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n1781464430057_10",
+      "source": "n1781464430057",
+      "target": "10",
+      "label": "Stignasi",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430057_n1781464430053",
+      "source": "n1781464430057",
+      "target": "n1781464430053",
+      "label": "Stignasi",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430057_n1781464430054",
+      "source": "n1781464430057",
+      "target": "n1781464430054",
+      "label": "Stignasi",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n1781464430057_n1781464430055",
+      "source": "n1781464430057",
+      "target": "n1781464430055",
+      "label": "Stignasi",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430057_n1781464430056",
+      "source": "n1781464430057",
+      "target": "n1781464430056",
+      "label": "Stignasi",
+      "weight": 3.5
+    },
+    {
+      "id": "e_3_n1781464430058",
+      "source": "3",
+      "target": "n1781464430058",
+      "label": "muy amigos",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430058_n1781464430057",
+      "source": "n1781464430058",
+      "target": "n1781464430057",
+      "label": "Prima",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430058_n1781464430043",
+      "source": "n1781464430058",
+      "target": "n1781464430043",
+      "label": "Ex-lio",
+      "weight": -1
+    },
+    {
+      "id": "e_n1781464430058_10",
+      "source": "n1781464430058",
+      "target": "10",
+      "label": "primo amiga",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430053_n1781464430058",
+      "source": "n1781464430053",
+      "target": "n1781464430058",
+      "label": "primo amiga",
+      "weight": 2.6
+    },
+    {
+      "id": "e_n1781464430059_n1781464430058",
+      "source": "n1781464430059",
+      "target": "n1781464430058",
+      "label": "amigos daniela",
+      "weight": 4
+    },
+    {
+      "id": "e_3_n1781464430059",
+      "source": "3",
+      "target": "n1781464430059",
+      "label": "amigos daniela",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430059_1",
+      "source": "n1781464430059",
+      "target": "1",
+      "label": "Concidos",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430058_1",
+      "source": "n1781464430058",
+      "target": "1",
+      "label": "conocidos",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430047_7",
+      "source": "n1781464430047",
+      "target": "7",
+      "label": "Salle",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430047_8",
+      "source": "n1781464430047",
+      "target": "8",
+      "label": "Salle",
+      "weight": 3.2
+    },
+    {
+      "id": "e_n1781464430047_9",
+      "source": "n1781464430047",
+      "target": "9",
+      "label": "Salle",
+      "weight": 0.4
+    },
+    {
+      "id": "e_n1781464430047_11",
+      "source": "n1781464430047",
+      "target": "11",
+      "label": "Salle",
+      "weight": 3.6
+    },
+    {
+      "id": "e_n1781464430047_12",
+      "source": "n1781464430047",
+      "target": "12",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430047_1781464348317",
+      "source": "n1781464430047",
+      "target": "1781464348317",
+      "label": "Salle",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430047_1781464430038",
+      "source": "n1781464430047",
+      "target": "1781464430038",
+      "label": "Salle",
+      "weight": 3.3
+    },
+    {
+      "id": "e_n1781464430047_n1781464430039",
+      "source": "n1781464430047",
+      "target": "n1781464430039",
+      "label": "Salle",
+      "weight": 3.9
+    },
+    {
+      "id": "e_10_9",
+      "source": "10",
+      "target": "9",
+      "label": "conocido",
+      "weight": 0
+    },
+    {
+      "id": "e_10_n1781464430039",
+      "source": "10",
+      "target": "n1781464430039",
+      "label": "conocido",
+      "weight": -0.6
+    },
+    {
+      "id": "e_10_7",
+      "source": "10",
+      "target": "7",
+      "label": "conocido",
+      "weight": 0
+    },
+    {
+      "id": "e_10_1781464348317",
+      "source": "10",
+      "target": "1781464348317",
+      "label": "",
+      "weight": 3
+    },
+    {
+      "id": "e_10_12",
+      "source": "10",
+      "target": "12",
+      "label": "conocido+",
+      "weight": 1
+    },
+    {
+      "id": "e_10_1781464430038",
+      "source": "10",
+      "target": "1781464430038",
+      "label": "conocido",
+      "weight": 0.5
+    },
+    {
+      "id": "e_10_8",
+      "source": "10",
+      "target": "8",
+      "label": "",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n1781464430053_7",
+      "source": "n1781464430053",
+      "target": "7",
+      "label": "conocidos",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430053_8",
+      "source": "n1781464430053",
+      "target": "8",
+      "label": "amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n1781464430053_9",
+      "source": "n1781464430053",
+      "target": "9",
+      "label": "conocidos",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430053_12",
+      "source": "n1781464430053",
+      "target": "12",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430053_1781464348317",
+      "source": "n1781464430053",
+      "target": "1781464348317",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430053_n1781464430039",
+      "source": "n1781464430053",
+      "target": "n1781464430039",
+      "label": "conocidos",
+      "weight": 0.2
+    },
+    {
+      "id": "e_n1781464430053_n1781464430047",
+      "source": "n1781464430053",
+      "target": "n1781464430047",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430060_1",
+      "source": "n1781464430060",
+      "target": "1",
+      "label": "Salle",
+      "weight": 4.4
+    },
+    {
+      "id": "e_n1781464430060_7",
+      "source": "n1781464430060",
+      "target": "7",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430060_8",
+      "source": "n1781464430060",
+      "target": "8",
+      "label": "Salle",
+      "weight": 4.4
+    },
+    {
+      "id": "e_n1781464430060_9",
+      "source": "n1781464430060",
+      "target": "9",
+      "label": "Salle",
+      "weight": 3.8
+    },
+    {
+      "id": "e_n1781464430060_11",
+      "source": "n1781464430060",
+      "target": "11",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430060_12",
+      "source": "n1781464430060",
+      "target": "12",
+      "label": "Salle",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430060_1781464348317",
+      "source": "n1781464430060",
+      "target": "1781464348317",
+      "label": "Salle",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430060_1781464430038",
+      "source": "n1781464430060",
+      "target": "1781464430038",
+      "label": "Salle",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430060_n1781464430039",
+      "source": "n1781464430060",
+      "target": "n1781464430039",
+      "label": "Salle",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430052_7",
+      "source": "n1781464430052",
+      "target": "7",
+      "label": "cole",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430052_8",
+      "source": "n1781464430052",
+      "target": "8",
+      "label": "cole",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430052_9",
+      "source": "n1781464430052",
+      "target": "9",
+      "label": "cole",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430052_1781464348317",
+      "source": "n1781464430052",
+      "target": "1781464348317",
+      "label": "cole",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430052_1781464430038",
+      "source": "n1781464430052",
+      "target": "1781464430038",
+      "label": "cole",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430052_n1781464430039",
+      "source": "n1781464430052",
+      "target": "n1781464430039",
+      "label": "cole",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430047_n1781464430052",
+      "source": "n1781464430047",
+      "target": "n1781464430052",
+      "label": "cole",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430061_7",
+      "source": "n1781464430061",
+      "target": "7",
+      "label": "conocidos",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n1781464430061_8",
+      "source": "n1781464430061",
+      "target": "8",
+      "label": "Exes",
+      "weight": -3
+    },
+    {
+      "id": "e_n1781464430061_9",
+      "source": "n1781464430061",
+      "target": "9",
+      "label": "amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430061_11",
+      "source": "n1781464430061",
+      "target": "11",
+      "label": "conocidos",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430061_1781464348317",
+      "source": "n1781464430061",
+      "target": "1781464348317",
+      "label": "amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430061_1781464430038",
+      "source": "n1781464430061",
+      "target": "1781464430038",
+      "label": "conocidos",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430061_n1781464430039",
+      "source": "n1781464430061",
+      "target": "n1781464430039",
+      "label": "conocidos",
+      "weight": -1
+    },
+    {
+      "id": "e_n1781464430061_n1781464430047",
+      "source": "n1781464430061",
+      "target": "n1781464430047",
+      "label": "conocidos",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430061_n1781464430052",
+      "source": "n1781464430061",
+      "target": "n1781464430052",
+      "label": "conocidos",
+      "weight": 0
+    },
+    {
+      "id": "e_1_n1781464430061",
+      "source": "1",
+      "target": "n1781464430061",
+      "label": "conocidos",
+      "weight": -1
+    },
+    {
+      "id": "e_1781463974764_8",
+      "source": "1781463974764",
+      "target": "8",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430060_1781463974764",
+      "source": "n1781464430060",
+      "target": "1781463974764",
+      "label": "conocidas",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430061_n1781464430060",
+      "source": "n1781464430061",
+      "target": "n1781464430060",
+      "label": "Conocidas",
+      "weight": -1.6
+    },
+    {
+      "id": "e_n1781464430062_1",
+      "source": "n1781464430062",
+      "target": "1",
+      "label": "amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n1781464430062_7",
+      "source": "n1781464430062",
+      "target": "7",
+      "label": "amigos lejanos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430062_8",
+      "source": "n1781464430062",
+      "target": "8",
+      "label": "amigos lejanos",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n1781464430062_9",
+      "source": "n1781464430062",
+      "target": "9",
+      "label": "amigos lejanos",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430062_11",
+      "source": "n1781464430062",
+      "target": "11",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430062_12",
+      "source": "n1781464430062",
+      "target": "12",
+      "label": "amigos",
+      "weight": 3
+    },
+    {
+      "id": "e_n1781464430062_1781464348317",
+      "source": "n1781464430062",
+      "target": "1781464348317",
+      "label": "amigos lejanos",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n1781464430062_1781464430038",
+      "source": "n1781464430062",
+      "target": "1781464430038",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430062_n1781464430039",
+      "source": "n1781464430062",
+      "target": "n1781464430039",
+      "label": "amigos lejanos",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n1781464430062_n1781464430047",
+      "source": "n1781464430062",
+      "target": "n1781464430047",
+      "label": "conocidos",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430062_n1781464430060",
+      "source": "n1781464430062",
+      "target": "n1781464430060",
+      "label": "conocidos",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n1781464430062_10",
+      "source": "n1781464430062",
+      "target": "10",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430062_n1781464430053",
+      "source": "n1781464430062",
+      "target": "n1781464430053",
+      "label": "conocidas",
+      "weight": 2
+    },
+    {
+      "id": "e_n1781464430062_n1781464430054",
+      "source": "n1781464430062",
+      "target": "n1781464430054",
+      "label": "Stignasi",
+      "weight": 1
+    },
+    {
+      "id": "e_n1781464430062_n1781464430055",
+      "source": "n1781464430062",
+      "target": "n1781464430055",
+      "label": "Stignasi",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430062_n1781464430056",
+      "source": "n1781464430062",
+      "target": "n1781464430056",
+      "label": "Stignasi",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430062_n1781464430057",
+      "source": "n1781464430062",
+      "target": "n1781464430057",
+      "label": "Stignasi",
+      "weight": 0
+    },
+    {
+      "id": "e_n1781464430063_n1781464430062",
+      "source": "n1781464430063",
+      "target": "n1781464430062",
+      "label": "Pareja",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430062_n1781464430052",
+      "source": "n1781464430062",
+      "target": "n1781464430052",
+      "label": "concidos cercanos",
+      "weight": 2
+    },
+    {
+      "id": "e_11_4",
+      "source": "11",
+      "target": "4",
+      "label": "Uni",
+      "weight": 0.5
+    },
+    {
+      "id": "e_11_5",
+      "source": "11",
+      "target": "5",
+      "label": "conocido",
+      "weight": 0.5
+    },
+    {
+      "id": "e_11_6",
+      "source": "11",
+      "target": "6",
+      "label": "conocido",
+      "weight": 0.5
+    },
+    {
+      "id": "e_11_1781463974764",
+      "source": "11",
+      "target": "1781463974764",
+      "label": "conocidos",
+      "weight": 1
+    },
+    {
+      "id": "e_11_n1781464430043",
+      "source": "11",
+      "target": "n1781464430043",
+      "label": "Ex-hablarse",
+      "weight": -0.5
+    },
+    {
+      "id": "e_3_n1781464430064",
+      "source": "3",
+      "target": "n1781464430064",
+      "label": "sobrina",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430040_n1781464430064",
+      "source": "n1781464430040",
+      "target": "n1781464430064",
+      "label": "hermana",
+      "weight": -0.5
+    },
+    {
+      "id": "e_1_n1781464430064",
+      "source": "1",
+      "target": "n1781464430064",
+      "label": "tia",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430065_1",
+      "source": "n1781464430065",
+      "target": "1",
+      "label": "primo",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430065_3",
+      "source": "n1781464430065",
+      "target": "3",
+      "label": "primo",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430065_n1781464430040",
+      "source": "n1781464430065",
+      "target": "n1781464430040",
+      "label": "sobrino",
+      "weight": 4
+    },
+    {
+      "id": "e_n1781464430065_n1781464430064",
+      "source": "n1781464430065",
+      "target": "n1781464430064",
+      "label": "Hijo",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430066_1",
+      "source": "n1781464430066",
+      "target": "1",
+      "label": "materna",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430066_3",
+      "source": "n1781464430066",
+      "target": "3",
+      "label": "materna",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430066_n1781464430040",
+      "source": "n1781464430066",
+      "target": "n1781464430040",
+      "label": "hermana",
+      "weight": -0.5
+    },
+    {
+      "id": "e_n1781464430066_n1781464430064",
+      "source": "n1781464430066",
+      "target": "n1781464430064",
+      "label": "hermana",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430066_n1781464430065",
+      "source": "n1781464430066",
+      "target": "n1781464430065",
+      "label": "sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_1",
+      "source": "n1781464430067",
+      "target": "1",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_3",
+      "source": "n1781464430067",
+      "target": "3",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_n1781464430040",
+      "source": "n1781464430067",
+      "target": "n1781464430040",
+      "label": "sobrina",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_n1781464430064",
+      "source": "n1781464430067",
+      "target": "n1781464430064",
+      "label": "sobrina",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_n1781464430065",
+      "source": "n1781464430067",
+      "target": "n1781464430065",
+      "label": "primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430067_n1781464430066",
+      "source": "n1781464430067",
+      "target": "n1781464430066",
+      "label": "hija",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430068_1",
+      "source": "n1781464430068",
+      "target": "1",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_3",
+      "source": "n1781464430068",
+      "target": "3",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_n1781464430040",
+      "source": "n1781464430068",
+      "target": "n1781464430040",
+      "label": "tia",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_n1781464430064",
+      "source": "n1781464430068",
+      "target": "n1781464430064",
+      "label": "materna",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_n1781464430065",
+      "source": "n1781464430068",
+      "target": "n1781464430065",
+      "label": "primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_n1781464430066",
+      "source": "n1781464430068",
+      "target": "n1781464430066",
+      "label": "madre",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430068_n1781464430067",
+      "source": "n1781464430068",
+      "target": "n1781464430067",
+      "label": "hermana",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_1",
+      "source": "n1781464430069",
+      "target": "1",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_3",
+      "source": "n1781464430069",
+      "target": "3",
+      "label": "prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430040",
+      "source": "n1781464430069",
+      "target": "n1781464430040",
+      "label": "tia",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430064",
+      "source": "n1781464430069",
+      "target": "n1781464430064",
+      "label": "tia",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430065",
+      "source": "n1781464430069",
+      "target": "n1781464430065",
+      "label": "primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430066",
+      "source": "n1781464430069",
+      "target": "n1781464430066",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430067",
+      "source": "n1781464430069",
+      "target": "n1781464430067",
+      "label": "hermana",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430069_n1781464430068",
+      "source": "n1781464430069",
+      "target": "n1781464430068",
+      "label": "hermana",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_dani",
+      "source": "n1781464430041",
+      "target": "pat_dani",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_elisa",
+      "source": "n1781464430041",
+      "target": "pat_elisa",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_alicia",
+      "source": "n1781464430041",
+      "target": "pat_alicia",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_dani_pat_elisa",
+      "source": "pat_dani",
+      "target": "pat_elisa",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_dani_pat_alicia",
+      "source": "pat_dani",
+      "target": "pat_alicia",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_elisa_pat_alicia",
+      "source": "pat_elisa",
+      "target": "pat_alicia",
+      "label": "Hermanas",
+      "weight": 5
+    },
+    {
+      "id": "e_1_pat_dani",
+      "source": "1",
+      "target": "pat_dani",
+      "label": "Tío",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_elisa",
+      "source": "1",
+      "target": "pat_elisa",
+      "label": "Tía",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_etiene",
+      "source": "1",
+      "target": "pat_etiene",
+      "label": "Tío",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_alicia",
+      "source": "1",
+      "target": "pat_alicia",
+      "label": "Tía",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_dani_pat_andrea",
+      "source": "pat_dani",
+      "target": "pat_andrea",
+      "label": "Padre/Hija",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_dani_pat_clara",
+      "source": "pat_dani",
+      "target": "pat_clara",
+      "label": "Padre/Hija",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_dani_pat_nico",
+      "source": "pat_dani",
+      "target": "pat_nico",
+      "label": "Padre/Hijo",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_elisa_pat_max",
+      "source": "pat_elisa",
+      "target": "pat_max",
+      "label": "Madre/Hijo",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_elisa_pat_gabriela",
+      "source": "pat_elisa",
+      "target": "pat_gabriela",
+      "label": "Madre/Hija",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_etiene_pat_max",
+      "source": "pat_etiene",
+      "target": "pat_max",
+      "label": "Padre/Hijo",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_etiene_pat_gabriela",
+      "source": "pat_etiene",
+      "target": "pat_gabriela",
+      "label": "Padre/Hija",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_elisa_pat_etiene",
+      "source": "pat_elisa",
+      "target": "pat_etiene",
+      "label": "Matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_alicia_pat_pablo",
+      "source": "pat_alicia",
+      "target": "pat_pablo",
+      "label": "Madre/Hijo",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_alicia_pat_matilda",
+      "source": "pat_alicia",
+      "target": "pat_matilda",
+      "label": "Madre/Hija",
+      "weight": 5
+    },
+    {
+      "id": "e_1_pat_andrea",
+      "source": "1",
+      "target": "pat_andrea",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_clara",
+      "source": "1",
+      "target": "pat_clara",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_nico",
+      "source": "1",
+      "target": "pat_nico",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_max",
+      "source": "1",
+      "target": "pat_max",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_gabriela",
+      "source": "1",
+      "target": "pat_gabriela",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_pablo",
+      "source": "1",
+      "target": "pat_pablo",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_matilda",
+      "source": "1",
+      "target": "pat_matilda",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_1_pat_carlos",
+      "source": "1",
+      "target": "pat_carlos",
+      "label": "Pareja prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_andrea_pat_carlos",
+      "source": "pat_andrea",
+      "target": "pat_carlos",
+      "label": "Pareja",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_andrea_pat_clara",
+      "source": "pat_andrea",
+      "target": "pat_clara",
+      "label": "Hermanas",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_andrea_pat_nico",
+      "source": "pat_andrea",
+      "target": "pat_nico",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_clara_pat_nico",
+      "source": "pat_clara",
+      "target": "pat_nico",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_max_pat_gabriela",
+      "source": "pat_max",
+      "target": "pat_gabriela",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_pablo_pat_matilda",
+      "source": "pat_pablo",
+      "target": "pat_matilda",
+      "label": "Hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_andrea_pat_max",
+      "source": "pat_andrea",
+      "target": "pat_max",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_andrea_pat_gabriela",
+      "source": "pat_andrea",
+      "target": "pat_gabriela",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_andrea_pat_pablo",
+      "source": "pat_andrea",
+      "target": "pat_pablo",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_andrea_pat_matilda",
+      "source": "pat_andrea",
+      "target": "pat_matilda",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_max",
+      "source": "pat_clara",
+      "target": "pat_max",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_gabriela",
+      "source": "pat_clara",
+      "target": "pat_gabriela",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_pablo",
+      "source": "pat_clara",
+      "target": "pat_pablo",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_matilda",
+      "source": "pat_clara",
+      "target": "pat_matilda",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_max",
+      "source": "pat_nico",
+      "target": "pat_max",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_gabriela",
+      "source": "pat_nico",
+      "target": "pat_gabriela",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_pablo",
+      "source": "pat_nico",
+      "target": "pat_pablo",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_matilda",
+      "source": "pat_nico",
+      "target": "pat_matilda",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_max_pat_pablo",
+      "source": "pat_max",
+      "target": "pat_pablo",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_max_pat_matilda",
+      "source": "pat_max",
+      "target": "pat_matilda",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_gabriela_pat_pablo",
+      "source": "pat_gabriela",
+      "target": "pat_pablo",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_gabriela_pat_matilda",
+      "source": "pat_gabriela",
+      "target": "pat_matilda",
+      "label": "Primos",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_dani",
+      "source": "3",
+      "target": "pat_dani",
+      "label": "Tío",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_elisa",
+      "source": "3",
+      "target": "pat_elisa",
+      "label": "Tía",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_etiene",
+      "source": "3",
+      "target": "pat_etiene",
+      "label": "Tío",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_alicia",
+      "source": "3",
+      "target": "pat_alicia",
+      "label": "Tía",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_andrea",
+      "source": "3",
+      "target": "pat_andrea",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_clara",
+      "source": "3",
+      "target": "pat_clara",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_nico",
+      "source": "3",
+      "target": "pat_nico",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_max",
+      "source": "3",
+      "target": "pat_max",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_gabriela",
+      "source": "3",
+      "target": "pat_gabriela",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_pablo",
+      "source": "3",
+      "target": "pat_pablo",
+      "label": "Primo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_3_pat_matilda",
+      "source": "3",
+      "target": "pat_matilda",
+      "label": "Prima",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n1781464430041_pat_andrea",
+      "source": "n1781464430041",
+      "target": "pat_andrea",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_clara",
+      "source": "n1781464430041",
+      "target": "pat_clara",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_nico",
+      "source": "n1781464430041",
+      "target": "pat_nico",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_max",
+      "source": "n1781464430041",
+      "target": "pat_max",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_gabriela",
+      "source": "n1781464430041",
+      "target": "pat_gabriela",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_pablo",
+      "source": "n1781464430041",
+      "target": "pat_pablo",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430041_pat_matilda",
+      "source": "n1781464430041",
+      "target": "pat_matilda",
+      "label": "Sobrino/a",
+      "weight": 5
+    },
+    {
+      "id": "e_pat_andrea_pat_elisa",
+      "source": "pat_andrea",
+      "target": "pat_elisa",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_andrea_pat_alicia",
+      "source": "pat_andrea",
+      "target": "pat_alicia",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_elisa",
+      "source": "pat_clara",
+      "target": "pat_elisa",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_clara_pat_alicia",
+      "source": "pat_clara",
+      "target": "pat_alicia",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_elisa",
+      "source": "pat_nico",
+      "target": "pat_elisa",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_nico_pat_alicia",
+      "source": "pat_nico",
+      "target": "pat_alicia",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_max_pat_dani",
+      "source": "pat_max",
+      "target": "pat_dani",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_max_pat_alicia",
+      "source": "pat_max",
+      "target": "pat_alicia",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_gabriela_pat_dani",
+      "source": "pat_gabriela",
+      "target": "pat_dani",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_gabriela_pat_alicia",
+      "source": "pat_gabriela",
+      "target": "pat_alicia",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_pablo_pat_dani",
+      "source": "pat_pablo",
+      "target": "pat_dani",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_pablo_pat_elisa",
+      "source": "pat_pablo",
+      "target": "pat_elisa",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_matilda_pat_dani",
+      "source": "pat_matilda",
+      "target": "pat_dani",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_matilda_pat_elisa",
+      "source": "pat_matilda",
+      "target": "pat_elisa",
+      "label": "Sobrino",
+      "weight": 4.5
+    },
+    {
+      "id": "e_pat_etiene_pat_dani",
+      "source": "pat_etiene",
+      "target": "pat_dani",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_alicia",
+      "source": "pat_etiene",
+      "target": "pat_alicia",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_andrea",
+      "source": "pat_etiene",
+      "target": "pat_andrea",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_carlos",
+      "source": "pat_etiene",
+      "target": "pat_carlos",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_clara",
+      "source": "pat_etiene",
+      "target": "pat_clara",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_nico",
+      "source": "pat_etiene",
+      "target": "pat_nico",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_pablo",
+      "source": "pat_etiene",
+      "target": "pat_pablo",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_pat_etiene_pat_matilda",
+      "source": "pat_etiene",
+      "target": "pat_matilda",
+      "label": "Familia",
+      "weight": 4
+    },
+    {
+      "id": "e_11_n1781464430060_lio",
+      "source": "11",
+      "target": "n1781464430060",
+      "label": "Lío",
+      "specialType": "lio"
+    },
+    {
+      "id": "e_11_n1781464430062_lio",
+      "source": "11",
+      "target": "n1781464430062",
+      "label": "Lío",
+      "specialType": "lio"
+    },
+    {
+      "id": "e_n1781464430060_7_sexo",
+      "source": "n1781464430060",
+      "target": "7",
+      "label": "Sexo",
+      "specialType": "sexo"
+    },
+    {
+      "id": "e_n1781464430060_12_sexo",
+      "source": "n1781464430060",
+      "target": "12",
+      "label": "Sexo",
+      "specialType": "sexo"
+    },
+    {
+      "id": "e_1_n1781464430060_lio",
+      "source": "1",
+      "target": "n1781464430060",
+      "label": "Lío",
+      "specialType": "lio"
+    },
+    {
+      "id": "e_n10000_n10001",
+      "source": "n10000",
+      "target": "n10001",
+      "label": "matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430040",
+      "source": "n10000",
+      "target": "n1781464430040",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430040",
+      "source": "n10001",
+      "target": "n1781464430040",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430064",
+      "source": "n10000",
+      "target": "n1781464430064",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430066",
+      "source": "n10000",
+      "target": "n1781464430066",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430064",
+      "source": "n10001",
+      "target": "n1781464430064",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430066",
+      "source": "n10001",
+      "target": "n1781464430066",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430065",
+      "source": "n10000",
+      "target": "n1781464430065",
+      "label": "abuelo",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430065",
+      "source": "n10001",
+      "target": "n1781464430065",
+      "label": "abuela",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430067",
+      "source": "n10000",
+      "target": "n1781464430067",
+      "label": "abuelo",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430067",
+      "source": "n10001",
+      "target": "n1781464430067",
+      "label": "abuela",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430068",
+      "source": "n10000",
+      "target": "n1781464430068",
+      "label": "abuelo",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430068",
+      "source": "n10001",
+      "target": "n1781464430068",
+      "label": "abuela",
+      "weight": 5
+    },
+    {
+      "id": "e_n10000_n1781464430069",
+      "source": "n10000",
+      "target": "n1781464430069",
+      "label": "abuelo",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n1781464430069",
+      "source": "n10001",
+      "target": "n1781464430069",
+      "label": "abuela",
+      "weight": 5
+    },
+    {
+      "id": "e_1_n10000",
+      "source": "1",
+      "target": "n10000",
+      "label": "abuelo",
+      "weight": 5
+    },
+    {
+      "id": "e_1_n10001",
+      "source": "1",
+      "target": "n10001",
+      "label": "abuela",
+      "weight": 5
+    },
+    {
+      "id": "e_n10001_n10002",
+      "source": "n10001",
+      "target": "n10002",
+      "label": "hermanas",
+      "weight": 5
+    },
+    {
+      "id": "e_n10002_n1781464430040",
+      "source": "n10002",
+      "target": "n1781464430040",
+      "label": "tía",
+      "weight": 4
+    },
+    {
+      "id": "e_n10002_1",
+      "source": "n10002",
+      "target": "1",
+      "label": "tía abuela",
+      "weight": 3
+    },
+    {
+      "id": "e_n10002_3",
+      "source": "n10002",
+      "target": "3",
+      "label": "tía abuela",
+      "weight": 3
+    },
+    {
+      "id": "e_n10002_n10004",
+      "source": "n10002",
+      "target": "n10004",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10002_n10006",
+      "source": "n10002",
+      "target": "n10006",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10002_n10008",
+      "source": "n10002",
+      "target": "n10008",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10004_n10005",
+      "source": "n10004",
+      "target": "n10005",
+      "label": "matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_n10004_n10009",
+      "source": "n10004",
+      "target": "n10009",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10004_n10010",
+      "source": "n10004",
+      "target": "n10010",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10005_n10009",
+      "source": "n10005",
+      "target": "n10009",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10005_n10010",
+      "source": "n10005",
+      "target": "n10010",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10006_n10007",
+      "source": "n10006",
+      "target": "n10007",
+      "label": "matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_n10006_n10011",
+      "source": "n10006",
+      "target": "n10011",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10007_n10011",
+      "source": "n10007",
+      "target": "n10011",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10008_n10012",
+      "source": "n10008",
+      "target": "n10012",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10008_n10013",
+      "source": "n10008",
+      "target": "n10013",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_1_n10004",
+      "source": "1",
+      "target": "n10004",
+      "label": "tía segunda",
+      "weight": 3
+    },
+    {
+      "id": "e_1_n10006",
+      "source": "1",
+      "target": "n10006",
+      "label": "tío segundo",
+      "weight": 3
+    },
+    {
+      "id": "e_1_n10008",
+      "source": "1",
+      "target": "n10008",
+      "label": "tío segundo",
+      "weight": 3
+    },
+    {
+      "id": "e_1_n10009",
+      "source": "1",
+      "target": "n10009",
+      "label": "prima 2da",
+      "weight": 2
+    },
+    {
+      "id": "e_1_n10010",
+      "source": "1",
+      "target": "n10010",
+      "label": "prima 2da",
+      "weight": 2
+    },
+    {
+      "id": "e_1_n10011",
+      "source": "1",
+      "target": "n10011",
+      "label": "prima 2da",
+      "weight": 2
+    },
+    {
+      "id": "e_1_n10012",
+      "source": "1",
+      "target": "n10012",
+      "label": "prima 2da",
+      "weight": 2
+    },
+    {
+      "id": "e_1_n10013",
+      "source": "1",
+      "target": "n10013",
+      "label": "primo 2do",
+      "weight": 2
+    },
+    {
+      "id": "e_n10004_n1781464430064",
+      "source": "n10004",
+      "target": "n1781464430064",
+      "label": "prima hermana",
+      "weight": 4
+    },
+    {
+      "id": "e_n10006_n1781464430064",
+      "source": "n10006",
+      "target": "n1781464430064",
+      "label": "primo hermano",
+      "weight": 4
+    },
+    {
+      "id": "e_n10008_n1781464430064",
+      "source": "n10008",
+      "target": "n1781464430064",
+      "label": "primo hermano",
+      "weight": 4
+    },
+    {
+      "id": "e_n10004_n1781464430066",
+      "source": "n10004",
+      "target": "n1781464430066",
+      "label": "prima hermana",
+      "weight": 4
+    },
+    {
+      "id": "e_n10006_n1781464430066",
+      "source": "n10006",
+      "target": "n1781464430066",
+      "label": "primo hermano",
+      "weight": 4
+    },
+    {
+      "id": "e_n10008_n1781464430066",
+      "source": "n10008",
+      "target": "n1781464430066",
+      "label": "primo hermano",
+      "weight": 4
+    },
+    {
+      "id": "e_n10014_n10015",
+      "source": "n10014",
+      "target": "n10015",
+      "label": "matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_n10014_n10000",
+      "source": "n10014",
+      "target": "n10000",
+      "label": "prima hermana",
+      "weight": 4
+    },
+    {
+      "id": "e_n10014_n10016",
+      "source": "n10014",
+      "target": "n10016",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10014_n10019",
+      "source": "n10014",
+      "target": "n10019",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10014_n10021",
+      "source": "n10014",
+      "target": "n10021",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10014_n10024",
+      "source": "n10014",
+      "target": "n10024",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10015_n10016",
+      "source": "n10015",
+      "target": "n10016",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10015_n10019",
+      "source": "n10015",
+      "target": "n10019",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10015_n10021",
+      "source": "n10015",
+      "target": "n10021",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10015_n10024",
+      "source": "n10015",
+      "target": "n10024",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10016_n10017",
+      "source": "n10016",
+      "target": "n10017",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10016_n10018",
+      "source": "n10016",
+      "target": "n10018",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10019_n10020",
+      "source": "n10019",
+      "target": "n10020",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10021_n10022",
+      "source": "n10021",
+      "target": "n10022",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10021_n10023",
+      "source": "n10021",
+      "target": "n10023",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10024_3",
+      "source": "n10024",
+      "target": "3",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10024_n10025",
+      "source": "n10024",
+      "target": "n10025",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10024_n10026",
+      "source": "n10024",
+      "target": "n10026",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10024_n10027",
+      "source": "n10024",
+      "target": "n10027",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_1_n10014",
+      "source": "1",
+      "target": "n10014",
+      "label": "tía abuela 2da",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10015",
+      "source": "1",
+      "target": "n10015",
+      "label": "tío abuelo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10016",
+      "source": "1",
+      "target": "n10016",
+      "label": "tío segundo",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10019",
+      "source": "1",
+      "target": "n10019",
+      "label": "tío segundo",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10021",
+      "source": "1",
+      "target": "n10021",
+      "label": "tía segunda",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10024",
+      "source": "1",
+      "target": "n10024",
+      "label": "tío segundo",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10017",
+      "source": "1",
+      "target": "n10017",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10018",
+      "source": "1",
+      "target": "n10018",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10020",
+      "source": "1",
+      "target": "n10020",
+      "label": "prima 2da",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10022",
+      "source": "1",
+      "target": "n10022",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10023",
+      "source": "1",
+      "target": "n10023",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10025",
+      "source": "1",
+      "target": "n10025",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10026",
+      "source": "1",
+      "target": "n10026",
+      "label": "primo 2do",
+      "weight": 1
+    },
+    {
+      "id": "e_1_n10027",
+      "source": "1",
+      "target": "n10027",
+      "label": "prima 2da",
+      "weight": 1
+    },
+    {
+      "id": "e_n10028_8",
+      "source": "n10028",
+      "target": "8",
+      "label": "hermanos",
+      "weight": 5
+    },
+    {
+      "id": "e_n10028_n10029",
+      "source": "n10028",
+      "target": "n10029",
+      "label": "pareja",
+      "weight": 5
+    },
+    {
+      "id": "e_n10029_pat_pablo",
+      "source": "n10029",
+      "target": "pat_pablo",
+      "label": "amigo cercano",
+      "weight": 4
+    },
+    {
+      "id": "e_n10030_n10031",
+      "source": "n10030",
+      "target": "n10031",
+      "label": "matrimonio",
+      "weight": 5
+    },
+    {
+      "id": "e_n10030_10",
+      "source": "n10030",
+      "target": "10",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10030_n10032",
+      "source": "n10030",
+      "target": "n10032",
+      "label": "padre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10031_10",
+      "source": "n10031",
+      "target": "10",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_n10031_n10032",
+      "source": "n10031",
+      "target": "n10032",
+      "label": "madre",
+      "weight": 5
+    },
+    {
+      "id": "e_10_n10032",
+      "source": "10",
+      "target": "n10032",
+      "label": "hermanas",
+      "weight": 5
+    },
+    {
+      "id": "e_n1781464430040_n10031",
+      "source": "n1781464430040",
+      "target": "n10031",
+      "label": "amigas",
+      "weight": 2.5
+    },
+    {
+      "id": "e_1_n10033",
+      "source": "1",
+      "target": "n10033",
+      "label": "amiga",
+      "weight": 4
+    },
+    {
+      "id": "e_1_n10034",
+      "source": "1",
+      "target": "n10034",
+      "label": "bastante amigo",
+      "weight": 3.8
+    },
+    {
+      "id": "e_1_n10035",
+      "source": "1",
+      "target": "n10035",
+      "label": "neutro",
+      "weight": 0
+    },
+    {
+      "id": "e_n10033_n10038",
+      "source": "n10033",
+      "target": "n10038",
+      "label": "pareja",
+      "weight": 5
+    },
+    {
+      "id": "e_1_n10038",
+      "source": "1",
+      "target": "n10038",
+      "label": "conocido",
+      "weight": 3
+    },
+    {
+      "id": "e_n10033_n1781464430052",
+      "source": "n10033",
+      "target": "n1781464430052",
+      "label": "amigos",
+      "weight": 3.5
+    },
+    {
+      "id": "e_n10034_n1781464430052",
+      "source": "n10034",
+      "target": "n1781464430052",
+      "label": "muy amigos",
+      "weight": 4
+    },
+    {
+      "id": "e_n10034_7",
+      "source": "n10034",
+      "target": "7",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_8",
+      "source": "n10034",
+      "target": "8",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_9",
+      "source": "n10034",
+      "target": "9",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_11",
+      "source": "n10034",
+      "target": "11",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_12",
+      "source": "n10034",
+      "target": "12",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_1781464348317",
+      "source": "n10034",
+      "target": "1781464348317",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_1781464430038",
+      "source": "n10034",
+      "target": "1781464430038",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_n1781464430039",
+      "source": "n10034",
+      "target": "n1781464430039",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_n1781464430060",
+      "source": "n10034",
+      "target": "n1781464430060",
+      "label": "conocido",
+      "weight": 0.5
+    },
+    {
+      "id": "e_n10034_n10028",
+      "source": "n10034",
+      "target": "n10028",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10034_n1781464430062",
+      "source": "n10034",
+      "target": "n1781464430062",
+      "label": "conocido",
+      "weight": 1.5
+    },
+    {
+      "id": "e_n10036_11",
+      "source": "n10036",
+      "target": "11",
+      "label": "ex-pareja",
+      "weight": -0.5
+    },
+    {
+      "id": "e_n10036_n10035",
+      "source": "n10036",
+      "target": "n10035",
+      "label": "mejor amiga",
+      "weight": 5
+    },
+    {
+      "id": "e_n10036_7",
+      "source": "n10036",
+      "target": "7",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_8",
+      "source": "n10036",
+      "target": "8",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_9",
+      "source": "n10036",
+      "target": "9",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_12",
+      "source": "n10036",
+      "target": "12",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_1781464348317",
+      "source": "n10036",
+      "target": "1781464348317",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_1781464430038",
+      "source": "n10036",
+      "target": "1781464430038",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_n1781464430039",
+      "source": "n10036",
+      "target": "n1781464430039",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_n10028",
+      "source": "n10036",
+      "target": "n10028",
+      "label": "conocido",
+      "weight": 1
+    },
+    {
+      "id": "e_n10036_10",
+      "source": "n10036",
+      "target": "10",
+      "label": "mala relación",
+      "weight": -2
+    },
+    {
+      "id": "e_n10036_n1781464430053",
+      "source": "n10036",
+      "target": "n1781464430053",
+      "label": "mala relación",
+      "weight": -1
+    },
+    {
+      "id": "e_n10036_n1781464430054",
+      "source": "n10036",
+      "target": "n1781464430054",
+      "label": "mala relación",
+      "weight": -1
+    },
+    {
+      "id": "e_n10036_n10030",
+      "source": "n10036",
+      "target": "n10030",
+      "label": "mala relación",
+      "weight": -1
+    },
+    {
+      "id": "e_n10036_n10031",
+      "source": "n10036",
+      "target": "n10031",
+      "label": "mala relación",
+      "weight": -1
+    },
+    {
+      "id": "e_n10036_n10032",
+      "source": "n10036",
+      "target": "n10032",
+      "label": "mala relación",
+      "weight": -1
+    },
+    {
+      "id": "e_n10036_1",
+      "source": "n10036",
+      "target": "1",
+      "label": "mala relación",
+      "weight": -1.5
+    },
+    {
+      "id": "e_n10035_n10037",
+      "source": "n10035",
+      "target": "n10037",
+      "label": "mejor amigo",
+      "weight": 4.5
+    },
+    {
+      "id": "e_n10035_n1781464430047",
+      "source": "n10035",
+      "target": "n1781464430047",
+      "label": "amigo",
+      "weight": 3
+    },
+    {
+      "id": "e_n10035_10",
+      "source": "n10035",
+      "target": "10",
+      "label": "amiga",
+      "weight": 2.5
+    },
+    {
+      "id": "e_n10014_n1781464430067",
+      "source": "n10014",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10014_n1781464430068",
+      "source": "n10014",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10014_n1781464430069",
+      "source": "n10014",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10014_n1781464430065",
+      "source": "n10014",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10015_n1781464430067",
+      "source": "n10015",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10015_n1781464430068",
+      "source": "n10015",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10015_n1781464430069",
+      "source": "n10015",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10015_n1781464430065",
+      "source": "n10015",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10016_n1781464430067",
+      "source": "n10016",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10016_n1781464430068",
+      "source": "n10016",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10016_n1781464430069",
+      "source": "n10016",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10016_n1781464430065",
+      "source": "n10016",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10019_n1781464430067",
+      "source": "n10019",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10019_n1781464430068",
+      "source": "n10019",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10019_n1781464430069",
+      "source": "n10019",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10019_n1781464430065",
+      "source": "n10019",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10021_n1781464430067",
+      "source": "n10021",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10021_n1781464430068",
+      "source": "n10021",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10021_n1781464430069",
+      "source": "n10021",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10021_n1781464430065",
+      "source": "n10021",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10024_n1781464430067",
+      "source": "n10024",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10024_n1781464430068",
+      "source": "n10024",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10024_n1781464430069",
+      "source": "n10024",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10024_n1781464430065",
+      "source": "n10024",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10017_n1781464430067",
+      "source": "n10017",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10017_n1781464430068",
+      "source": "n10017",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10017_n1781464430069",
+      "source": "n10017",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10017_n1781464430065",
+      "source": "n10017",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10018_n1781464430067",
+      "source": "n10018",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10018_n1781464430068",
+      "source": "n10018",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10018_n1781464430069",
+      "source": "n10018",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10018_n1781464430065",
+      "source": "n10018",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10020_n1781464430067",
+      "source": "n10020",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10020_n1781464430068",
+      "source": "n10020",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10020_n1781464430069",
+      "source": "n10020",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10020_n1781464430065",
+      "source": "n10020",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10022_n1781464430067",
+      "source": "n10022",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10022_n1781464430068",
+      "source": "n10022",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10022_n1781464430069",
+      "source": "n10022",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10022_n1781464430065",
+      "source": "n10022",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10023_n1781464430067",
+      "source": "n10023",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10023_n1781464430068",
+      "source": "n10023",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10023_n1781464430069",
+      "source": "n10023",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10023_n1781464430065",
+      "source": "n10023",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10025_n1781464430067",
+      "source": "n10025",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10025_n1781464430068",
+      "source": "n10025",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10025_n1781464430069",
+      "source": "n10025",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10025_n1781464430065",
+      "source": "n10025",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10026_n1781464430067",
+      "source": "n10026",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10026_n1781464430068",
+      "source": "n10026",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10026_n1781464430069",
+      "source": "n10026",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10026_n1781464430065",
+      "source": "n10026",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10027_n1781464430067",
+      "source": "n10027",
+      "target": "n1781464430067",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10027_n1781464430068",
+      "source": "n10027",
+      "target": "n1781464430068",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10027_n1781464430069",
+      "source": "n10027",
+      "target": "n1781464430069",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_n10027_n1781464430065",
+      "source": "n10027",
+      "target": "n1781464430065",
+      "label": "familia",
+      "weight": 1
+    },
+    {
+      "id": "e_3_n1781464430070",
+      "source": "3",
+      "target": "n1781464430070",
+      "label": "Exes",
+      "weight": -2
+    },
+    {
+      "id": "visual_n10036_n1781464430070",
+      "source": "n10036",
+      "target": "n1781464430070",
+      "label": "pareja",
+      "weight": 4.5
+    },
+    {
+      "id": "visual_n10032_3",
+      "source": "n10032",
+      "target": "3",
+      "label": "amiga de la infancia",
+      "weight": 1.5
+    }
+  ],
+  "colors": {
+    "Yo": "#e74c3c",
+    "Pareja": "#9b59b6",
+    "Familia": "#2ecc71",
+    "Uni": "#3498db",
+    "Amigos": "#f1c40f",
+    "Salle": "#A8CFA8",
+    "Yo, Uni": "#E9C5CC",
+    "S": "#4f8ef7",
+    "Sa": "#7c5cf7",
+    "Sal": "#e74c3c",
+    "Sall": "#2ecc71",
+    "U": "#f39c12",
+    "UN": "#1abc9c",
+    "UNI": "#e67e22",
+    "Un": "#9b59b6",
+    "F": "#3498db",
+    "Fa": "#e91e63",
+    "Fam": "#00bcd4",
+    "Fami": "#ff5722",
+    "Famil": "#8bc34a",
+    "Famili": "#ffc107",
+    "A": "#607d8b",
+    "Am": "#f06292",
+    "Ami": "#4db6ac",
+    "Amig": "#7986cb",
+    "Amigo": "#aed581",
+    "Abrera": "#ff8a65",
+    "M": "#4f8ef7",
+    "Me": "#7c5cf7",
+    "Mej": "#e74c3c",
+    "Mejo": "#2ecc71",
+    "V": "#f39c12",
+    "Ve": "#1abc9c",
+    "Ves": "#e67e22",
+    "B": "#9b59b6",
+    "Be": "#3498db",
+    "Bes": "#e91e63",
+    "Best": "#00bcd4",
+    "BestF": "#ff5722",
+    "BestFr": "#8bc34a",
+    "BestFri": "#ffc107",
+    "BestFrie": "#607d8b",
+    "BestFrien": "#f06292",
+    "BestFriend": "#4db6ac",
+    "BestFriends": "#7986cb",
+    "t": "#4f8ef7",
+    "te": "#7c5cf7",
+    "r": "#e74c3c",
+    "re": "#2ecc71",
+    "tr": "#f39c12",
+    "tre": "#1abc9c",
+    "tres": "#e67e22",
+    "tresm": "#9b59b6",
+    "tresmo": "#3498db",
+    "tresmos": "#e91e63",
+    "tresmosq": "#00bcd4",
+    "tresmosqu": "#ff5722",
+    "tresmosque": "#8bc34a",
+    "tresmosquet": "#ffc107",
+    "tresmosquete": "#607d8b",
+    "tresmosqueter": "#f06292",
+    "tresmosquetera": "#4db6ac",
+    "tresmosqueteras": "#7986cb",
+    "Mugenders": "#f750f1",
+    "MU": "#7c5cf7",
+    "Mu": "#e74c3c",
+    "Mug": "#2ecc71",
+    "Muge": "#f39c12",
+    "Mugen": "#1abc9c",
+    "Mugend": "#e67e22",
+    "Mugende": "#9b59b6",
+    "Mugender": "#3498db",
+    "Stignasi": "#046c1e",
+    "s": "#7c5cf7",
+    "St": "#e74c3c",
+    "Sti": "#2ecc71",
+    "Stig": "#f39c12",
+    "Stign": "#1abc9c",
+    "Stigna": "#e67e22",
+    "Stignas": "#9b59b6",
+    "ST": "#3498db",
+    "STI": "#e91e63",
+    "Ss": "#00bcd4",
+    "StiF": "#ff5722",
+    "StiFr": "#8bc34a",
+    "StiFri": "#ffc107",
+    "StiFrie": "#607d8b",
+    "StiFrien": "#f06292",
+    "StiFriend": "#4db6ac",
+    "StiFriends": "#7986cb",
+    "C": "#aed581",
+    "Ca": "#ff8a65",
+    "Cac": "#4f8ef7",
+    "Cach": "#7c5cf7",
+    "Cacho": "#e74c3c",
+    "Cachor": "#2ecc71",
+    "Cachorr": "#f39c12",
+    "Cachorri": "#1abc9c",
+    "Cachorrit": "#e67e22",
+    "Cachorrita": "#9b59b6",
+    "Cachorritas": "#ff00ae",
+    "amigos daniela": "#580585",
+    "a": "#7c5cf7",
+    "am": "#e74c3c",
+    "ami": "#2ecc71",
+    "amig": "#f39c12",
+    "amigo": "#1abc9c",
+    "amigoa": "#e67e22",
+    "amigos": "#9b59b6",
+    "amigos d": "#3498db",
+    "amigos da": "#e91e63",
+    "amigos dan": "#00bcd4",
+    "amigos dani": "#ff5722",
+    "amigos danie": "#8bc34a",
+    "amigos daniel": "#ffc107",
+    "sa": "#4f8ef7",
+    "sal": "#7c5cf7",
+    "sall": "#e74c3c",
+    "salle": "#2ecc71",
+    "alle": "#f39c12",
+    "c": "#1abc9c",
+    "co": "#e67e22",
+    "col": "#9b59b6",
+    "cole": "#3b1e12",
+    "m": "#e91e63",
+    "mu": "#00bcd4",
+    "mug": "#ff5722",
+    "muge": "#8bc34a",
+    "mugen": "#ffc107",
+    "mugend": "#607d8b",
+    "mugende": "#f06292",
+    "mugender": "#4db6ac",
+    "mugenders": "#7986cb",
+    "E": "#FF6B6B",
+    "Ex": "#4ECDC4",
+    "Ex-": "#FFE66D",
+    "Ex-`": "#A78BFA",
+    "Ex-à": "#34D399",
+    "Ex-àr": "#FB923C",
+    "Ex-àre": "#60A5FA",
+    "Ex-àrek": "#F472B6",
+    "Ex-p": "#22D3EE",
+    "Ex-pa": "#A3E635",
+    "Ex-par": "#F97316",
+    "Ex-pare": "#C084FC",
+    "Ex-parej": "#2DD4BF",
+    "Ex-pareja": "#FDA4AF",
+    "Co": "#FF6B6B",
+    "Col": "#4ECDC4",
+    "Cole": "#FFE66D",
+    "materna": "#A78BFA",
+    "p": "#34D399",
+    "pa": "#FB923C",
+    "pat": "#60A5FA",
+    "pate": "#F472B6",
+    "pater": "#22D3EE",
+    "patern": "#A3E635",
+    "paterna": "#F97316",
+    "Salle cole": "#FF6B6B",
+    "Sall cole": "#4ECDC4",
+    "Sal cole": "#FFE66D",
+    "Sa cole": "#A78BFA",
+    "S cole": "#34D399",
+    "Amigoscole": "#FB923C",
+    "Amigocole": "#60A5FA",
+    "Amigcole": "#F472B6",
+    "Amicole": "#22D3EE",
+    "Amcole": "#A3E635",
+    "Acole": "#F97316",
+    "Aymerich": "#FF6B6B",
+    "Elenas": "#4ECDC4",
+    "Familia politica": "#FFE66D"
+  },
+  "hiddenGroups": ["Familia", "Aymerich", "Elenas", "Familia politica", "materna", "paterna"],
+  "hiddenByParentGroups": ["Aymerich", "Elenas", "Familia politica", "materna", "paterna"],
+  "hiddenNodes": [],
+  "settings": {
+    "repulsion": 38600,
+    "spring": 71,
+    "showLabels": false,
+    "showSpecialLinks": true
+  }
+}

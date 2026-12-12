@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* El tema lo decide la app (preferencia del usuario o del sistema) poniendo data-theme en <html>. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Tokens de color: una sola fuente para toda la interfaz. Oscuro por defecto; claro con data-theme="light". */
+@theme {
+  --color-bg: #0f1115;
+  --color-surface: #161920;
+  --color-surface-2: #1f232c;
+  --color-border: #2a2f3a;
+  --color-fg: #e6e8ee;
+  --color-muted: #8b93a7;
+  --color-accent: #6d8cff;
+  --color-accent-fg: #0b0d12;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+:root[data-theme="light"] {
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef0f4;
+  --color-border: #dde1e8;
+  --color-fg: #151821;
+  --color-muted: #5d6578;
+  --color-accent: #3b5bdb;
+  --color-accent-fg: #ffffff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}

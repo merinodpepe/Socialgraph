@@ -1,0 +1,24 @@
+appId: com.socialgraph.app
+productName: Social Graph
+copyright: Uso personal
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - out/**
+  - resources/**
+  - package.json
+linux:
+  target: AppImage
+  category: Office
+  icon: resources/icon.png
+  executableName: social-graph
+  syncDesktopName: true
+  synopsis: Tu red de relaciones, visual y entendible
+  desktop:
+    entry:
+      Name: Social Graph
+      Comment: Edita y entiende tu red de relaciones
+      Keywords: grafo;red;familia;amigos;relaciones;
+appImage:
+  artifactName: Social-Graph-${version}.AppImage
